@@ -37,7 +37,7 @@ pipeline {
         stage('download source code') {
             steps {
                 git(
-                    url: 'https://github.com',
+                    url: 'https://github.com/sanni-githu/studentlab.git/',
                     branch: 'main'
                 )
             }
