@@ -7,7 +7,6 @@ pipeline {
                 git(
                     url: 'https://github.com/sanni-githu/studentlab.git/',
                     branch: 'main',
-                    credentialsld: 'githubcred'
                 )
             }
         }
