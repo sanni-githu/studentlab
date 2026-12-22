@@ -6,7 +6,6 @@ pipeline {
                 git(
                     url: 'https://github.com',
                     branch: 'main',
-                    credentialsId: 'githubcred'
                 )
             }
         }
