@@ -29,8 +29,7 @@ pipeline {
             }
         }
     }
-}
-post {
+    post {
         success {
             emailext(
                 subject: "SUCCESS: StudentLab Deployment",
@@ -67,3 +66,5 @@ Please check the Jenkins console output.
             )
         }
     }
+}
+
